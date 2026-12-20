@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Manoj1576/leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Manoj1576/leetcode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Manoj1576/leetcode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/Manoj1576/leetcode/tree/master/0283-move-zeroes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Manoj1576/leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0419-battleships-in-a-board](https://github.com/Manoj1576/leetcode/tree/master/0419-battleships-in-a-board) |
 | [0566-reshape-the-matrix](https://github.com/Manoj1576/leetcode/tree/master/0566-reshape-the-matrix) |
@@ -59,4 +60,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Manoj1576/leetcode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Manoj1576/leetcode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/Manoj1576/leetcode/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
