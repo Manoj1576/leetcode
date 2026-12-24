@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Manoj1576/leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Manoj1576/leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Manoj1576/leetcode/tree/master/0136-single-number) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Manoj1576/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Manoj1576/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Manoj1576/leetcode/tree/master/0283-move-zeroes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Manoj1576/leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Manoj1576/leetcode/tree/master/0035-search-insert-position) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Manoj1576/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Manoj1576/leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0704-binary-search](https://github.com/Manoj1576/leetcode/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Manoj1576/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manoj1576/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/Manoj1576/leetcode/tree/master/0088-merge-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Manoj1576/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Manoj1576/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Manoj1576/leetcode/tree/master/0283-move-zeroes) |
 ## String
