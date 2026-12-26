@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Manoj1576/leetcode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Manoj1576/leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Manoj1576/leetcode/tree/master/0189-rotate-array) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Manoj1576/leetcode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
